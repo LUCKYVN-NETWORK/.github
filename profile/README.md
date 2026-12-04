@@ -46,7 +46,7 @@
     </td>
     <td align="center" width="180">
       <a href="https://github.com/StellarSeal"><img src="https://github.com/StellarSeal.png?size=200" width="88" alt="StellarSeal_" /><br/><b>StellarSeal_</b></a><br/>
-      <sub>🌀 Head developer<br/>Skyblock · Survival · Java tools</sub>
+      <sub>🌀 Back-end operations / Lead optimizer</sub>
     </td>
   </tr>
 </table>
