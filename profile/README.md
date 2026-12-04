@@ -35,6 +35,11 @@
       <a href="https://github.com/seuldz2005"><img src="https://github.com/seuldz2005.png?size=200" width="88" alt="Crush_Seul" /><br/><b>Crush_Seul</b></a><br/>
       <sub>🌠 Co-owner · Full-stack<br/>Server operations</sub>
     </td>
+  </tr>
+</table>
+
+<table align="center">
+  <tr>
     <td align="center" width="180">
       <a href="https://github.com/SunshroomChan"><img src="https://github.com/SunshroomChan.png?size=200" width="88" alt="hoang1454" /><br/><b>hoang1454</b></a><br/>
       <sub>💤 Semi-inactive<br/>Back-end · Pterodactyl operations</sub>
@@ -44,6 +49,9 @@
       <sub>🌀 Head developer<br/>Skyblock · Survival · Java tools</sub>
     </td>
   </tr>
+</table>
+
+<table align="center">
   <tr>
     <td align="center" width="180">
       <a href="https://github.com/dathuyn"><img src="https://github.com/dathuyn.png?size=200" width="88" alt="DatxCute" /><br/><b>DatxCute</b></a><br/>
@@ -51,11 +59,11 @@
     </td>
     <td align="center" width="180">
       <a href="https://github.com/Tun1Kit"><img src="https://github.com/Tun1Kit.png?size=200" width="88" alt="kitnef" /><br/><b>kitnef</b></a><br/>
-      <sub>👾 Larp vibe coder<br/>we added 2 weeks ago</sub>
+      <sub>👾 Developer/Gameplay designer</sub>
     </td>
     <td align="center" width="180">
-      <a href="https://discord.gg/luckyvn"><img src="https://img.shields.io/badge/-%2B-302b63?style=for-the-badge" height="88" alt="You?" /><br/><b>You?</b></a><br/>
-      <sub>✨ Come say hi<br/>on our Discord</sub>
+      <a href="https://github.com/cosmicthankss"><img src="https://github.com/cosmicthankss.png?size=200" width="88" alt="CosmicThanks" /><br/><b>CosmicThanks</b></a><br/>
+      <sub>🎨 Gameplay/Model designer</sub>
     </td>
   </tr>
 </table>
